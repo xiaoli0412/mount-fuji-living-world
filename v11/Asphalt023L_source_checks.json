@@ -1,0 +1,90 @@
+{
+  "path": "v11/city/source/Asphalt023L_1K-JPG.zip",
+  "bytes": 9205158,
+  "sha256": "4dc278f2beaefee2a86ebbbd8bbe2a44a7bc74f35bd513cab563d5de03390d68",
+  "asset_id": "Asphalt023L",
+  "surface_size_m": [
+    2.5,
+    2.5
+  ],
+  "tool_technique": "surface photogrammetry",
+  "source": "https://ambientcg.com/view?id=Asphalt023L",
+  "provider": "ambientCG",
+  "author": "单项页面未单列",
+  "license": "CC0-1.0",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "upstream_release": "2022-10-02",
+  "download_date_JST": "2026-12-16",
+  "files": [
+    {
+      "file": "Asphalt023L_1K-JPG_AmbientOcclusion.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "L",
+      "sha256": "f391d40a7020d99634043ef166d9ed08057920592ce74d7f23adec0f97177317",
+      "bytes": 518117
+    },
+    {
+      "file": "Asphalt023L_1K-JPG_Color.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "RGB",
+      "sha256": "a2bc2e86e1d31ca5765da9c2b4ce09bd7ff14c2ca459f5ae3adf4d9bf6685075",
+      "bytes": 1456691
+    },
+    {
+      "file": "Asphalt023L_1K-JPG_Displacement.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "L",
+      "sha256": "3f4e1dd4f3f1b5b9e55a2ff03a8b2019a630265ce4f2fc06d00185eac61223f1",
+      "bytes": 662813
+    },
+    {
+      "file": "Asphalt023L_1K-JPG_NormalDX.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "RGB",
+      "sha256": "0d3fc6b84780bd72241fc6b33c9343a0f26d4b7a6d3a1af64dd1665c84bca4ab",
+      "bytes": 2210510
+    },
+    {
+      "file": "Asphalt023L_1K-JPG_NormalGL.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "RGB",
+      "sha256": "0d3263cc4be5383da3041e3a51b5e1da65556e99e3f772890bf39e12e424a4cc",
+      "bytes": 2205440
+    },
+    {
+      "file": "Asphalt023L_1K-JPG_Roughness.jpg",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "channels": "L",
+      "sha256": "ed54740c45a37aa0ae68424f0d1102dddb0a8505576615fb7b324a316c75a358",
+      "bytes": 626431
+    },
+    {
+      "file": "Asphalt023L.png",
+      "pixels": [
+        512,
+        512
+      ],
+      "channels": "RGBA",
+      "sha256": "062d167526a06116bde8efd5e7acb9852cc828109204bfbbe38e1ef39ddd3753",
+      "bytes": 407537
+    }
+  ]
+}

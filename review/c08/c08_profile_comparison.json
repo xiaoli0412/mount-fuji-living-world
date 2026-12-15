@@ -1,0 +1,50 @@
+{
+  "count_gt8": 17396,
+  "total": 518400,
+  "changed_area_gt8": [
+    373,
+    46,
+    882,
+    253
+  ],
+  "pixel_count_outside_machine": 0,
+  "p99": 30.0,
+  "camera": "08 · Honcho / vending glass and the street beyond",
+  "frame": 1116,
+  "objects": [
+    {
+      "name": "本町 • 雪代 | 03 · 朝もや • P500",
+      "original_height_m": 0.2140360027551651,
+      "new_height_m": 0.1850000023841858,
+      "min_z": 0.0,
+      "same_cabinet_local_location": [
+        0.24698497354984283,
+        -0.2593762278556824,
+        1.5479999780654907
+      ]
+    },
+    {
+      "name": "本町 • 雪代 | 08 · 一煎 • P500",
+      "original_height_m": 0.2140360027551651,
+      "new_height_m": 0.20200000703334808,
+      "min_z": 0.0,
+      "same_cabinet_local_location": [
+        0.24701611697673798,
+        0.1330270618200302,
+        1.5479999780654907
+      ]
+    },
+    {
+      "name": "本町 • 雪代 | 09 · 麦の風 • P500",
+      "original_height_m": 0.2140360027551651,
+      "new_height_m": 0.19599999487400055,
+      "min_z": 0.0,
+      "same_cabinet_local_location": [
+        0.2465047389268875,
+        0.2122025191783905,
+        1.5479999780654907
+      ]
+    }
+  ],
+  "tests": "12 samples CPU, common existing F1116 animated camera, lighting, lens, exposure, denoising"
+}

@@ -43,5 +43,23 @@
     "source": "original assets, files and historical private reference archive",
     "state": "CHECKPOINT",
     "rights": "never remote-push unreviewed third-party photos, decals, audio or archive"
+  },
+  {
+    "id": "FUJI-V9-C07-WATER-AB",
+    "path": "v9/nature/water/富士山_V9_C07_水岸实渲对照.jpg",
+    "bytes": 439452,
+    "sha256": "08266bd7704ce5ed08e7d8aa5c078126f4ecd1107ff6473284e86c6fc7503fee",
+    "source": "F960 matched CPU Cycles and Hrykt licensed reference",
+    "state": "LOCAL_GEOMETRY_REVIEW_PASSED",
+    "rights": "Hrykt (CC0) photo, original renders; subject to source package provenance"
+  },
+  {
+    "id": "FUJI-V9-C07-WATER-ASSET",
+    "path": "v9/nature/water/Fuji_V9_C07_水岸低坎独立试件.zip",
+    "bytes": 5111215,
+    "sha256": "b8c36d3893d17918cddff132df3fc8e50d1d78867bdc832a695a092093ef6c25",
+    "source": "independent editable guide and local reseat trial",
+    "state": "REOPEN_VERIFIED_DELIVERED",
+    "rights": "CC0 field reference; GSI/Yamanashi attribution documented; master not altered"
   }
 ]

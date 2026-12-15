@@ -1,0 +1,209 @@
+{
+  "fps": 24,
+  "packed_audio": [
+    [
+      "fuji_v3.wav",
+      true
+    ]
+  ],
+  "rows": [
+    {
+      "shot": 1,
+      "frame": 66,
+      "range": [
+        1,
+        132
+      ],
+      "camera": "01 · Ubuyagasaki / the lakeshore before light",
+      "lens_mm": 29.0,
+      "position": [
+        1662.470703125,
+        -1195.6593017578125,
+        2.9147138595581055
+      ],
+      "render": "C01-f0066.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 2,
+      "frame": 198,
+      "range": [
+        133,
+        264
+      ],
+      "camera": "02 · Oishi / reeds, cedar, mooring",
+      "lens_mm": 45.0,
+      "position": [
+        -21.253435134887695,
+        2.69677472114563,
+        1.6401145458221436
+      ],
+      "render": "C02-f0198.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 3,
+      "frame": 336,
+      "range": [
+        265,
+        408
+      ],
+      "camera": "03 · Gekkōji / doors close",
+      "lens_mm": 31.0,
+      "position": [
+        4588.06103515625,
+        -3335.45166015625,
+        -55.003360748291016
+      ],
+      "render": "C03-f0336.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 4,
+      "frame": 516,
+      "range": [
+        409,
+        624
+      ],
+      "camera": "04 · Gekkōji / the train leaves",
+      "lens_mm": 42.0,
+      "position": [
+        4590.2666015625,
+        -3326.75732421875,
+        -55.26421356201172
+      ],
+      "render": "C04-f0516.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 5,
+      "frame": 696,
+      "range": [
+        625,
+        768
+      ],
+      "camera": "05 · Nishiura / a closed alley",
+      "lens_mm": 35.0,
+      "position": [
+        4921.125,
+        -3509.95166015625,
+        -70.27011108398438
+      ],
+      "render": "C05-f0696.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 6,
+      "frame": 828,
+      "range": [
+        769,
+        888
+      ],
+      "camera": "06 · Used tableware / room with no owner visible",
+      "lens_mm": 75.0,
+      "position": [
+        27.683677673339844,
+        16.204683303833008,
+        2.208569288253784
+      ],
+      "render": "C06-f0828.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 7,
+      "frame": 960,
+      "range": [
+        889,
+        1032
+      ],
+      "camera": "07 · Myojinbashi / waters meet",
+      "lens_mm": 39.0,
+      "position": [
+        5405.71728515625,
+        -3054.390869140625,
+        -85.29000091552734
+      ],
+      "render": "C07-f0960.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 8,
+      "frame": 1116,
+      "range": [
+        1033,
+        1200
+      ],
+      "camera": "08 · Honcho / vending glass and the street beyond",
+      "lens_mm": 38.0,
+      "position": [
+        5122.28173828125,
+        -3379.850830078125,
+        -76.13666534423828
+      ],
+      "render": "C08-f1116.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    },
+    {
+      "shot": 9,
+      "frame": 1370,
+      "range": [
+        1201,
+        1440
+      ],
+      "camera": "09 · Honcho II / the mountain wakes first",
+      "lens_mm": 63.279998779296875,
+      "position": [
+        5136.03564453125,
+        -3361.07958984375,
+        -76.71538543701172
+      ],
+      "render": "C09-f1370.jpg",
+      "device": "CPU",
+      "spp": 5,
+      "dimensions": [
+        640,
+        360
+      ]
+    }
+  ]
+}

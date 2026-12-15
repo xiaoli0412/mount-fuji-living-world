@@ -1,0 +1,13 @@
+*.blend
+*.blend1
+renders/
+cache/
+proof/
+private-reference/
+*.wav
+*.mp4
+*.tar
+*.log
+.env*
+*.pem
+*.key

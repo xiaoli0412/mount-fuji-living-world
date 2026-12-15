@@ -61,5 +61,23 @@
     "source": "independent editable guide and local reseat trial",
     "state": "REOPEN_VERIFIED_DELIVERED",
     "rights": "CC0 field reference; GSI/Yamanashi attribution documented; master not altered"
+  },
+  {
+    "id": "FUJI-V9-C07C09-REOPENED-BLEND",
+    "path": "v9/terrain/c07_c09/Mount_Fuji_V9_C07C09_九镜累积校样.blend",
+    "bytes": 358033558,
+    "sha256": "273c5de43455b1df05ab7b4a81e0cdd16a338e83f78ea7e0e8e2a9f6d194be0e",
+    "source": "C07 bank + independently reviewed C09 snow optics; reopened / rollback tested",
+    "state": "PRIVATE_DELIVERED",
+    "rights": "user-only work checkpoint; no GitHub redistribution"
+  },
+  {
+    "id": "FUJI-V9-C07C09-REGRESSION",
+    "path": "v9/terrain/c07_c09/富士山_V9_水岸和鲜雪_三镜回归实渲.jpg",
+    "bytes": 674788,
+    "sha256": "96ab6d3265cfc5d18e813b8fbf13f4822fc5074f1c3076edc610c327272cc7ae",
+    "source": "real matched Cycles across C01/C07/C09",
+    "state": "PRIVATE_DELIVERED",
+    "rights": "renders only, not final"
   }
 ]

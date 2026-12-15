@@ -1,0 +1,47 @@
+[
+  {
+    "id": "FUJI-V9-BLEND-QA",
+    "path": "v9/Mount_Fuji_V9_九镜可编辑校样.blend",
+    "bytes": 352657252,
+    "sha256": "a19e889f849be0834dd0ef835ccb2b7752cb7577fe616feb94f040f88f5b19c8",
+    "source": "derived from archived corner-window .blend + scoped C09-E geometry",
+    "state": "INTERNAL_REOPENED",
+    "rights": "private working delivery; re-distribution rights not audited"
+  },
+  {
+    "id": "FUJI-DEM-SOURCE",
+    "path": "v9/terrain/SOURCES.from_scene.txt",
+    "bytes": 6306,
+    "sha256": "a416b7facc353c6a0393c2ddcf3af2030a4d881aad2b854885d8a4b627f4cbd3",
+    "source": "GSI source credit from reopened Blender",
+    "state": "REFERENCES",
+    "rights": "source attribution required; underlying terrain redistribution verify separately"
+  },
+  {
+    "id": "FUJI-V9-DIRECTOR",
+    "path": "v9/导演分镜_V9.md",
+    "bytes": 5492,
+    "sha256": "847dd0259bdef832935d715dbcdec52eb1638dde86ced69163c5714df4d1d86d",
+    "source": "original V9 adaptation + source URLs",
+    "state": "REVIEW",
+    "rights": "original text; reference photos not bundled"
+  },
+  {
+    "id": "FUJI-V9-9CAM-BOARD",
+    "path": "v9/previews/富士山_V9_九镜实渲分镜.jpg",
+    "bytes": 731988,
+    "sha256": "cd06b87ec40610ad00fcb9ed8e61ca34bcbdcfa9cc111e5019549f47a8332dff",
+    "source": "actual CPU Cycles previews 640x360 each",
+    "state": "REVIEW",
+    "rights": "user project preview only"
+  },
+  {
+    "id": "FUJI-V9-ARCHIVE",
+    "path": "v9/backup/pre-v9-20261215/engineering-and-evidence.tar",
+    "bytes": 1647616000,
+    "sha256": "42f1636fda776be709aaef83ddbf6f4f8a4163b7d5f108ee0670c44bea8d5a69",
+    "source": "original assets, files and historical private reference archive",
+    "state": "CHECKPOINT",
+    "rights": "never remote-push unreviewed third-party photos, decals, audio or archive"
+  }
+]
